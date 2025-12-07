@@ -1,0 +1,153 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="UIOReporta.Mobile.Views.CrearReportePage">
+
+    <Grid>
+
+        <!-- FONDO REAL QUE SÍ FUNCIONA EN TODAS LAS PLATAFORMAS -->
+        <Image Source="pattern_quito.png"
+               Aspect="AspectFill"
+               Opacity="1" />
+
+        <!-- CONTENIDO ENCIMA DEL FONDO -->
+        <ScrollView>
+            <VerticalStackLayout Padding="20" Spacing="15">
+
+                <!-- LOGO -->
+                <Image Source="logo_uioreporta.png"
+                       WidthRequest="140"
+                       HeightRequest="140"
+                       HorizontalOptions="Center"
+                       Margin="0,20,0,5"/>
+
+                <!-- TÍTULO -->
+                <Label Text="UIO REPORTA"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       TextColor="#0A2A52"
+                       HorizontalOptions="Center"/>
+
+                <!-- SUBTÍTULO -->
+                <Label Text="Selecciona un tipo de reporte:"
+                       FontSize="16"
+                       TextColor="#1A3C6B"
+                       HorizontalOptions="Center"
+                       Margin="0,0,0,20"/>
+
+                <!-- GRID 2x3 -->
+                <Grid ColumnDefinitions="*,*"
+                      RowDefinitions="Auto,Auto,Auto"
+                      ColumnSpacing="15"
+                      RowSpacing="18">
+
+                    <!-- INFRAESTRUCTURA -->
+                    <Frame Grid.Row="0" Grid.Column="0"
+                           CornerRadius="20"
+                           BackgroundColor="#EDEBEB"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                            <Image Source="icon_infraestructura.png" WidthRequest="70" HeightRequest="70"/>
+                            <Label Text="Infraestructura" FontSize="16" TextColor="Black"/>
+                            <Button Text="Seleccionar"
+                                    BackgroundColor="#0A2A52"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="Infraestructura_Clicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- LIMPIEZA -->
+                    <Frame Grid.Row="0" Grid.Column="1"
+                           CornerRadius="20"
+                           BackgroundColor="#EDEBEB"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                            <Image Source="icon_limpieza.png" WidthRequest="70" HeightRequest="70"/>
+                            <Label Text="Limpieza" FontSize="16" TextColor="Black"/>
+                            <Button Text="Seleccionar"
+                                    BackgroundColor="#0A2A52"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="Limpieza_Clicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- RUIDO -->
+                    <Frame Grid.Row="1" Grid.Column="0"
+                           CornerRadius="20"
+                           BackgroundColor="#EDEBEB"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                            <Image Source="icon_ruido.png" WidthRequest="70" HeightRequest="70"/>
+                            <Label Text="Ruido" FontSize="16" TextColor="Black"/>
+                            <Button Text="Seleccionar"
+                                    BackgroundColor="#0A2A52"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="Ruido_Clicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- SEGURIDAD -->
+                    <Frame Grid.Row="1" Grid.Column="1"
+                           CornerRadius="20"
+                           BackgroundColor="#EDEBEB"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                            <Image Source="icon_seguridad.png" WidthRequest="70" HeightRequest="70"/>
+                            <Label Text="Seguridad" FontSize="16" TextColor="Black"/>
+                            <Button Text="Seleccionar"
+                                    BackgroundColor="#0A2A52"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="Seguridad_Clicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- TRÁNSITO -->
+                    <Frame Grid.Row="2" Grid.Column="0"
+                           CornerRadius="20"
+                           BackgroundColor="#EDEBEB"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                            <Image Source="icon_transito.png" WidthRequest="70" HeightRequest="70"/>
+                            <Label Text="Tránsito" FontSize="16" TextColor="Black"/>
+                            <Button Text="Seleccionar"
+                                    BackgroundColor="#0A2A52"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="Transito_Clicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- MASCOTAS -->
+                    <Frame Grid.Row="2" Grid.Column="1"
+                           CornerRadius="20"
+                           BackgroundColor="#EDEBEB"
+                           Padding="15"
+                           HasShadow="True">
+                        <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                            <Image Source="icon_mascotas.png" WidthRequest="70" HeightRequest="70"/>
+                            <Label Text="Mascotas" FontSize="16" TextColor="Black"/>
+                            <Button Text="Seleccionar"
+                                    BackgroundColor="#0A2A52"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    Clicked="Mascotas_Clicked"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                </Grid>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>

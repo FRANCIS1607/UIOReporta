@@ -1,0 +1,43 @@
+﻿@model IEnumerable<UIOReporta.Web.Models.Usuario>
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Usuarios";
+}
+
+<h2 class="admin-title">Usuarios Registrados</h2>
+
+<div class="admin-card">
+    <a href="@Url.Action("Create")" class="btn-uio">+ Crear Usuario</a>
+</div>
+
+<div class="admin-card">
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Cédula</th>
+                <th>Nombre</th>
+                <th>Correo</th>
+                <th>Teléfono</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var u in Model)
+            {
+                <tr>
+                    <td>@u.Cedula</td>
+                    <td>@u.Nombres @u.Apellidos</td>
+                    <td>@u.Correo</td>
+                    <td>@u.Telefono</td>
+
+                    <td>
+                        <a class="btn-uio-secondary" href="@Url.Action("Edit", new { id = u.Id })">Editar</a>
+                        <a class="btn-uio-secondary" href="@Url.Action("Details", new { id = u.Id })">Detalles</a>
+                        <a class="btn-uio-secondary" href="@Url.Action("Delete", new { id = u.Id })">Eliminar</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

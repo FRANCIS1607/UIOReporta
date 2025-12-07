@@ -1,0 +1,21 @@
+﻿@model UIOReporta.Web.Models.Usuario
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Detalles Usuario";
+}
+
+<h2 class="admin-title">Detalles del Usuario</h2>
+
+<div class="admin-card">
+    <p><strong>Cédula:</strong> @Model.Cedula</p>
+    <p><strong>Nombres:</strong> @Model.Nombres</p>
+    <p><strong>Apellidos:</strong> @Model.Apellidos</p>
+    <p><strong>Correo:</strong> @Model.Correo</p>
+    <p><strong>Teléfono:</strong> @Model.Telefono</p>
+
+    <br />
+
+    <a href="@Url.Action("Edit", new { id = Model.Id })" class="btn-uio">Editar</a>
+    <a href="@Url.Action("Index")" class="btn-uio-secondary">Volver</a>
+</div>

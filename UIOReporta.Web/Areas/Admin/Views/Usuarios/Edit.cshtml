@@ -1,0 +1,47 @@
+﻿@model UIOReporta.Web.Models.Usuario
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Editar Usuario";
+}
+
+<h2 class="admin-title">Editar Usuario</h2>
+
+<div class="admin-card">
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        @Html.HiddenFor(m => m.Id)
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Cedula)
+            @Html.TextBoxFor(m => m.Cedula, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Nombres)
+            @Html.TextBoxFor(m => m.Nombres, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Apellidos)
+            @Html.TextBoxFor(m => m.Apellidos, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Correo)
+            @Html.TextBoxFor(m => m.Correo, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Telefono)
+            @Html.TextBoxFor(m => m.Telefono, new { @class = "form-control uio-input" })
+        </div>
+
+        <br />
+
+        <button type="submit" class="btn-uio">Guardar Cambios</button>
+        <a href="@Url.Action("Index")" class="btn-uio-secondary">Cancelar</a>
+    }
+</div>

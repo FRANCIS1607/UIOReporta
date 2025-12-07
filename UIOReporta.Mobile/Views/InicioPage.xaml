@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="UIOReporta.Mobile.Views.InicioPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#e0ecf4">
+
+    <Grid>
+
+        <Image Source="pattern_quito.png"
+               Aspect="AspectFill"
+               Opacity="1" />
+
+        <ScrollView>
+            <VerticalStackLayout 
+                Padding="20"
+                Spacing="25"
+                VerticalOptions="CenterAndExpand"
+                HorizontalOptions="Center">
+
+                <Frame
+                    BackgroundColor="#88FFFFFF"
+                    CornerRadius="25"
+                    HasShadow="True"
+                    Padding="25"
+                    WidthRequest="330">
+
+                    <VerticalStackLayout Spacing="15" HorizontalOptions="Center">
+
+                        <Image 
+                            Source="logo_uioreporta.png"
+                            HeightRequest="130" />
+
+                        <Label 
+                            Text="UIO REPORTA"
+                            FontSize="28"
+                            FontAttributes="Bold"
+                            HorizontalOptions="Center"
+                            TextColor="#003b6f"/>
+
+                        <Label 
+                            Text="Reporta incidentes en Quito de forma rápida y segura."
+                            FontSize="14"
+                            TextColor="#003b6f"
+                            HorizontalTextAlignment="Center"/>
+
+                        <Button
+                            Text="Iniciar Sesión"
+                            BackgroundColor="White"
+                            TextColor="Black"
+                            CornerRadius="20"
+                            HeightRequest="45"
+                            Command="{Binding GoToLoginCommand}" />
+
+                        <Button
+                            Text="Registrarse"
+                            BackgroundColor="#003b6f"
+                            TextColor="White"
+                            CornerRadius="20"
+                            HeightRequest="45"
+                            Command="{Binding GoToRegisterCommand}" />
+
+                    </VerticalStackLayout>
+                </Frame>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>

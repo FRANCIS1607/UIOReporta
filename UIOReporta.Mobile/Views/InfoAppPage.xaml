@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="UIOReporta.Mobile.Views.InfoAppPage"
+    BackgroundColor="{StaticResource FondoGris}"
+    Title="Información">
+
+    <Grid>
+
+        <Image Source="pattern_quito.png"
+               Aspect="AspectFill"
+               Opacity="1"
+               IsEnabled="False"/>
+
+        <ScrollView>
+            <VerticalStackLayout Padding="25" Spacing="25">
+
+                <Image Source="logo_uioreporta.png"
+                       HeightRequest="160"
+                       HorizontalOptions="Center"/>
+
+                <Frame BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="25"
+                       HasShadow="True"
+                       BorderColor="Black">
+
+                    <VerticalStackLayout Spacing="15">
+
+                        <Label Text="UIO Reporta"
+                               FontSize="26"
+                               FontAttributes="Bold"
+                               TextColor="#002A86"
+                               HorizontalTextAlignment="Center"/>
+
+                        <Label Text="Versión 1.0.0"
+                               FontSize="16"
+                               TextColor="#555"
+                               HorizontalTextAlignment="Center"/>
+
+                        <Label Text="Aplicación móvil para reportar incidentes dentro del Distrito Metropolitano de Quito. Permite enviar reportes con foto, ubicación y categoría, así como consultar el estado actual del reporte."
+                               FontSize="15"
+                               TextColor="#333"
+                               LineBreakMode="WordWrap"/>
+
+                        <Label Text="Desarrollado por:"
+                               FontSize="16"
+                               FontAttributes="Bold"
+                               TextColor="#002A86"/>
+
+                        <Label Text="• Francis Rodríguez
+                                     • Naim Cabrera
+                                     • PaulChuquitarco"
+                               FontSize="15"
+                               TextColor="#444"/>
+
+                        <Label Text="Universidad de las Américas - UDLA"
+                               FontSize="14"
+                               TextColor="#002A86"
+                               FontAttributes="Bold"
+                               Margin="0,15,0,0"
+                               HorizontalTextAlignment="Center"/>
+
+                    </VerticalStackLayout>
+
+                </Frame>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>

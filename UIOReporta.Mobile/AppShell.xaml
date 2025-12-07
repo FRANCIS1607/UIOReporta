@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Shell
+    x:Class="UIOReporta.Mobile.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:UIOReporta.Mobile.Views"
+    Shell.FlyoutBehavior="Disabled"
+    Title="UIO Reporta">
+
+    <!-- Pantalla Inicial -->
+    <ShellContent
+        Route="InicioPage"
+        ContentTemplate="{DataTemplate views:InicioPage}" />
+
+    <!-- LoginPage y RegisterPage ocultas (NO salen en el menú) -->
+    <ShellContent
+        Route="LoginPage"
+        ContentTemplate="{DataTemplate views:LoginPage}"
+        IsVisible="False" />
+
+    <ShellContent
+        Route="RegisterPage"
+        ContentTemplate="{DataTemplate views:RegisterPage}"
+        IsVisible="False" />
+
+    <!-- Páginas principales -->
+    <ShellContent
+        Route="MenuPage"
+        ContentTemplate="{DataTemplate views:MenuPage}" />
+
+    <ShellContent 
+        Route="MisReportesPage" 
+        ContentTemplate="{DataTemplate views:MisReportesPage}" />
+
+    <ShellContent 
+        Route="DetalleReportePage"
+        ContentTemplate="{DataTemplate views:DetalleReportePage}" />
+
+    <ShellContent 
+        Route="AjustesPage"
+        ContentTemplate="{DataTemplate views:AjustesPage}" />
+
+    <!-- Mapa: solo si tiene constructor vacío -->
+    <ShellContent 
+        Route="MapaPage"
+        ContentTemplate="{DataTemplate views:MapaPage}" />
+</Shell>

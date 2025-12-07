@@ -1,0 +1,20 @@
+﻿@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Dashboard";
+}
+
+<div class="admin-card">
+    <h2>Panel de Administración</h2>
+    <p>Bienvenido al panel de control de UIOReporta. Aquí puedes gestionar usuarios, reportes, categorías y recompensas.</p>
+</div>
+
+<div class="admin-card">
+    <h3>📊 Resumen del sistema</h3>
+
+    <ul style="font-size: 17px; line-height: 30px;">
+        <li>👤 Total de Usuarios: <strong>@ViewBag.Usuarios</strong></li>
+        <li>🚨 Total de Reportes: <strong>@ViewBag.Reportes</strong></li>
+        <li>📂 Total de Categorías: <strong>@ViewBag.Categorias</strong></li>
+        <li>🎁 Total de Recompensas: <strong>@ViewBag.Recompensas</strong></li>
+    </ul>
+</div>

@@ -1,0 +1,137 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title - Panel Admin UIOReporta</title>
+
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f7fa;
+            display: flex;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 240px;
+            background: #0A3A75;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            padding-top: 20px;
+        }
+
+            .sidebar h2 {
+                text-align: center;
+                margin-bottom: 30px;
+                font-size: 22px;
+                letter-spacing: 1px;
+            }
+
+            .sidebar a {
+                display: block;
+                padding: 14px 22px;
+                color: #fff;
+                text-decoration: none;
+                font-size: 15px;
+                transition: all 0.2s;
+            }
+
+                .sidebar a i {
+                    margin-right: 10px;
+                }
+
+                .sidebar a:hover {
+                    background: #1358B8;
+                }
+
+        /* CONTENIDO */
+        .main-content {
+            margin-left: 240px;
+            padding: 30px;
+            width: calc(100% - 240px);
+        }
+
+        /* TARJETAS */
+        .admin-card {
+            background: white;
+            padding: 22px;
+            margin-bottom: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        /* TABLAS CRUD */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        th {
+            background: #0A3A75;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        tr:hover {
+            background: #f1f5ff;
+        }
+
+        .btn {
+            padding: 8px 14px;
+            border-radius: 6px;
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+        }
+
+        .btn-create {
+            background: #1358B8;
+        }
+
+        .btn-edit {
+            background: #f0ad4e;
+        }
+
+        .btn-delete {
+            background: #d9534f;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>ADMIN UIO</h2>
+
+        <a href="/Admin/Dashboard"><i class="fa-solid fa-chart-bar"></i> Dashboard</a>
+        <a href="/Admin/Usuarios"><i class="fa-solid fa-users"></i> Usuarios</a>
+        <a href="/Admin/Reportes"><i class="fa-solid fa-flag"></i> Reportes</a>
+        <a href="/Admin/Categorias"><i class="fa-solid fa-folder"></i> Categorías</a>
+        <a href="/Admin/Recompensas"><i class="fa-solid fa-gift"></i> Recompensas</a>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="main-content">
+        @RenderBody()
+    </div>
+
+</body>
+</html>

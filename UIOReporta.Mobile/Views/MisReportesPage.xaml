@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="UIOReporta.Mobile.Views.MisReportesPage"
+    BackgroundColor="{StaticResource FondoGris}"
+    Title="Mis Reportes">
+
+    <Grid>
+
+        <!-- FONDO PATRÓN -->
+        <Image Source="pattern_quito.png"
+               Aspect="AspectFill"
+               Opacity="1"
+               IsEnabled="False" />
+
+        <CollectionView x:Name="listaReportes"
+                        Margin="20"
+                        SelectionMode="Single"
+                        SelectionChanged="OnReporteSelected">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+
+                    <Frame CornerRadius="18"
+                           Padding="15"
+                           Margin="0,10"
+                           HasShadow="True"
+                           BackgroundColor="White"
+                           BorderColor="Black">
+
+                        <Grid ColumnDefinitions="55,*,Auto"
+                              RowDefinitions="Auto, Auto">
+
+                            <!-- ICONO -->
+                            <Image Grid.RowSpan="2"
+                                   Source="{Binding Icono}"
+                                   WidthRequest="42"
+                                   HeightRequest="42"
+                                   VerticalOptions="Center"
+                                   Margin="0,0,12,0"/>
+
+                            <!-- TÍTULO -->
+                            <Label Text="{Binding Titulo}"
+                                   FontSize="17"
+                                   FontAttributes="Bold"
+                                   TextColor="#002A86"
+                                   Grid.Column="1"/>
+
+                            <!-- ESTADO -->
+                            <Frame Grid.Column="2"
+                                   Padding="8,3"
+                                   BackgroundColor="#DDE6FF"
+                                   CornerRadius="10"
+                                   VerticalOptions="Center">
+                                <Label Text="{Binding Estado}"
+                                       FontSize="12"
+                                       FontAttributes="Bold"
+                                       TextColor="#1A40FF"/>
+                            </Frame>
+
+                            <!-- CATEGORÍA -->
+                            <Label Text="{Binding Categoria}"
+                                   FontSize="14"
+                                   TextColor="#555"
+                                   Grid.Column="1"
+                                   Grid.Row="1"
+                                   Margin="0,4,0,0"/>
+
+                        </Grid>
+
+                    </Frame>
+
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>

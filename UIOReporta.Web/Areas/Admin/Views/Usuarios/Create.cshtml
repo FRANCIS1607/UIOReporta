@@ -1,0 +1,52 @@
+﻿@model UIOReporta.Web.Models.Usuario
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Crear Usuario";
+}
+
+<h2 class="admin-title">Crear Usuario</h2>
+
+<div class="admin-card">
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Cedula)
+            @Html.TextBoxFor(m => m.Cedula, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Nombres)
+            @Html.TextBoxFor(m => m.Nombres, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Apellidos)
+            @Html.TextBoxFor(m => m.Apellidos, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Correo)
+            @Html.TextBoxFor(m => m.Correo, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Telefono)
+            @Html.TextBoxFor(m => m.Telefono, new { @class = "form-control uio-input" })
+        </div>
+
+        <div class="form-group">
+            @Html.LabelFor(m => m.Contrasena)
+            @Html.PasswordFor(m => m.Contrasena, new { @class = "form-control uio-input" })
+        </div>
+
+        <br />
+
+        <button type="submit" class="btn-uio">Guardar</button>
+        <a href="@Url.Action("Index")" class="btn-uio-secondary">Cancelar</a>
+    }
+</div>

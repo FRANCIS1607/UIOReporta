@@ -1,0 +1,144 @@
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="UIOReporta.Mobile.Views.MenuPage">
+
+    <AbsoluteLayout>
+
+        <!-- 🔵 FONDO CORRECTO SIN IMAGEBRUSH -->
+        <Image 
+            Source="pattern_quito.png"
+            Aspect="AspectFill"
+            AbsoluteLayout.LayoutBounds="0,0,1,1"
+            AbsoluteLayout.LayoutFlags="All" />
+
+        <!-- 🔵 CONTENIDO ENCIMA DEL FONDO -->
+        <ScrollView AbsoluteLayout.LayoutBounds="0,0,1,1"
+                    AbsoluteLayout.LayoutFlags="All">
+
+            <VerticalStackLayout Padding="20" Spacing="25">
+
+                <!-- LOGO CENTRADO -->
+                <Image Source="logo_uioreporta.png"
+                       WidthRequest="160"
+                       HeightRequest="160"
+                       Margin="0,20,0,0"
+                       HorizontalOptions="Center" />
+
+                <!-- TÍTULO -->
+                <Label Text="UIO REPORTA"
+                       FontSize="32"
+                       FontAttributes="Bold"
+                       TextColor="#0A2A52"
+                       HorizontalOptions="Center"
+                       Margin="0,10,0,0" />
+
+                <!-- SUBTÍTULO -->
+                <Label Text="Selecciona una opción:"
+                       FontSize="18"
+                       TextColor="#1A3C6B"
+                       HorizontalOptions="Center"
+                       Margin="0,0,0,20" />
+
+
+                <!-- OPCIÓN: CREAR REPORTE -->
+                <Frame CornerRadius="20" BackgroundColor="#E3E3E3" Padding="15" HasShadow="True">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="45"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="✏️" FontSize="28" VerticalOptions="Center"/>
+
+                        <Label Grid.Column="1"
+                               Text="Crear Reporte"
+                               FontSize="22"
+                               VerticalOptions="Center"
+                               TextColor="#01013B"/>
+
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding GoToCrearReporteCommand}" />
+                        </Grid.GestureRecognizers>
+                    </Grid>
+                </Frame>
+
+
+                <!-- OPCIÓN: MIS REPORTES -->
+                <Frame CornerRadius="20" BackgroundColor="#E3E3E3" Padding="15" HasShadow="True">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="45"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="📄" FontSize="28" VerticalOptions="Center"/>
+                        <Label Grid.Column="1" TextColor="#01013B" Text="Mis Reportes" FontSize="22" VerticalOptions="Center"/>
+
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding GoToMisReportesCommand}" />
+                        </Grid.GestureRecognizers>
+                    </Grid>
+                </Frame>
+
+
+                <!-- OPCIÓN: NOTIFICACIONES -->
+                <Frame CornerRadius="20" BackgroundColor="#E3E3E3" Padding="15" HasShadow="True">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="45"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="🔔" FontSize="28" VerticalOptions="Center"/>
+                        <Label Grid.Column="1" TextColor="#01013B" Text="Notificaciones" FontSize="22" VerticalOptions="Center"/>
+
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding GoToNotificacionesCommand}" />
+                        </Grid.GestureRecognizers>
+                    </Grid>
+                </Frame>
+
+
+                <!-- OPCIÓN: MAPA -->
+                <Frame CornerRadius="20" BackgroundColor="#E3E3E3" Padding="15" HasShadow="True">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="45"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="🗺️" FontSize="28" VerticalOptions="Center"/>
+                        <Label Grid.Column="1" TextColor="#01013B" Text="Mapa" FontSize="22" VerticalOptions="Center"/>
+
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding GoToMapaCommand}" />
+                        </Grid.GestureRecognizers>
+                    </Grid>
+                </Frame>
+
+
+                <!-- OPCIÓN: AJUSTES -->
+                <Frame CornerRadius="20" BackgroundColor="#E3E3E3" Padding="15" HasShadow="True" Margin="0,0,0,25">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="45"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <Label Text="⚙️" FontSize="28" VerticalOptions="Center"/>
+                        <Label Grid.Column="1" TextColor="#01013B" Text="Ajustes" FontSize="22" VerticalOptions="Center"/>
+
+                        <Grid.GestureRecognizers>
+                            <TapGestureRecognizer Command="{Binding GoToAjustesCommand}" />
+                        </Grid.GestureRecognizers>
+                    </Grid>
+                </Frame>
+
+            </VerticalStackLayout>
+
+        </ScrollView>
+
+    </AbsoluteLayout>
+
+</ContentPage>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="UIOReporta.Mobile.Views.RegisterPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Registrarse"
+    BackgroundColor="#e0ecf4">
+
+    <Grid Padding="25">
+
+        <VerticalStackLayout Spacing="16">
+
+            <Image Source="logo_uioreporta.png"
+                   HeightRequest="120"
+                   HorizontalOptions="Center" />
+
+            <Entry x:Name="NameEntry"
+                   Placeholder="Nombre completo"
+                   TextColor="Black"
+                   PlaceholderColor="#777" />
+
+            <Entry x:Name="EmailEntry"
+                   Placeholder="Correo electrónico"
+                   Keyboard="Email"
+                   TextColor="Black"
+                   PlaceholderColor="#777" />
+
+            <Entry x:Name="PasswordEntry"
+                   Placeholder="Contraseña"
+                   IsPassword="True"
+                   TextColor="Black"
+                   PlaceholderColor="#777" />
+
+            <Button Text="Crear cuenta"
+                    BackgroundColor="#003B6F"
+                    TextColor="White"
+                    CornerRadius="20"
+                    HeightRequest="45" />
+
+        </VerticalStackLayout>
+    </Grid>
+
+</ContentPage>

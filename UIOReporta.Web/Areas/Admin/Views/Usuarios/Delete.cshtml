@@ -1,0 +1,23 @@
+﻿@model UIOReporta.Web.Models.Usuario
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    ViewBag.Title = "Eliminar Usuario";
+}
+
+<h2 class="admin-title">¿Eliminar Usuario?</h2>
+
+<div class="admin-card">
+
+    <p><strong>@Model.Nombres @Model.Apellidos</strong></p>
+    <p>Correo: @Model.Correo</p>
+
+    @using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+        @Html.HiddenFor(m => m.Id)
+
+        <button type="submit" class="btn-uio">Eliminar</button>
+        <a href="@Url.Action("Index")" class="btn-uio-secondary">Cancelar</a>
+    }
+</div>

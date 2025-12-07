@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title - UIO Reporta</title>
+    <link rel="stylesheet" href="~/Content/uio.css" />
+</head>
+<body class="uio-bg">
+
+    <!--CONTENIDO PRINCIPAL -->
+    <div class="uio-container">
+        @RenderBody()
+    </div>
+
+    @{
+        // Pantallas donde no se muestra la barra inferior
+        bool ocultarBarra = (ViewBag.Title == "Inicio"
+                          || ViewBag.Title == "Login"
+                          || ViewBag.Title == "Registro");
+    }
+
+    <!--BARRA INFERIOR (solo pantallas de usuario) -->
+    @if (!ocultarBarra)
+    {
+        <div class="bottom-nav">
+            <a href="/Home/Menu">
+                <img src="~/Content/img/icon_home.png" class="bottom-icon" />
+            </a>
+            <a href="/Reportes/Camara">
+                <img src="~/Content/img/icon_camera.png" class="bottom-icon" />
+            </a>
+            <a href="/Usuario/Perfil">
+                <img src="~/Content/img/icon_edit.png" class="bottom-icon" />
+            </a>
+        </div>
+    }
+
+</body>
+</html>

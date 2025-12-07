@@ -1,0 +1,50 @@
+﻿@{
+    ViewBag.Title = "Mi Perfil";
+}
+<a href="/Home/Menu" class="back-btn">
+    <img src="~/Content/img/icon_back.png" /> Atrás
+</a>
+<div class="perfil-container">
+
+    <h2 class="perfil-title">Mi Perfil</h2>
+
+    <div class="perfil-box">
+
+        <img src="~/Content/img/icon_camera.png" class="perfil-photo" />
+
+        <h3 class="perfil-name">Usuario Ejemplo</h3>
+
+        <p class="perfil-email">usuario@correo.com</p>
+
+        <div class="perfil-buttons">
+
+            <a href="/Usuario/PerfilDetalle" class="perfil-btn">
+                <img src="~/Content/img/icon_edit.png" class="perfil-btn-icon" />
+                Ver Perfil
+            </a>
+
+            <a href="/Reportes/MisReportes" class="perfil-btn">
+                <img src="~/Content/img/icon_seguridad.png" class="perfil-btn-icon" />
+                Mis Reportes
+            </a>
+
+            <a href="/Reportes/MisReportes" class="perfil-btn">
+                <img src="~/Content/img/icon_marker.png" class="perfil-btn-icon" />
+                Consultar Reportes
+            </a>
+
+            <a href="/Usuario/Recompensas" class="perfil-btn">
+                <img src="~/Content/img/icon_limpieza.png" class="perfil-btn-icon" />
+                Recompensas
+            </a>
+
+            <a href="/Home/Index" class="perfil-btn logout">
+                <img src="~/Content/img/icon_logout.png" class="perfil-btn-icon" />
+                Cerrar Sesión
+            </a>
+
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="UIOReporta.Mobile.Views.AjustesPage"
+    BackgroundColor="{StaticResource FondoGris}"
+    Title="Ajustes">
+
+    <Grid>
+
+        <!-- FONDO PATRÓN -->
+        <Image Source="pattern_quito.png"
+               Aspect="AspectFill"
+               Opacity="1"
+               IsEnabled="False" />
+
+        <ScrollView>
+            <VerticalStackLayout Spacing="30"
+                                 Padding="25"
+                                 VerticalOptions="Start">
+
+                <!-- ICONO SUPERIOR -->
+                <Image Source="dron_uioreporta.png"
+                       WidthRequest="180"
+                       HeightRequest="180"
+                       HorizontalOptions="Center"/>
+
+                <!-- BOTÓN EDITAR PERFIL -->
+                <Button Text="Editar Perfil"
+                        Style="{StaticResource BotonPrimario}"
+                        HeightRequest="55"
+                        Clicked="EditarPerfil_Clicked"/>
+
+                <!-- BOTÓN CAMBIAR CONTRASEÑA -->
+                <Button Text="Cambiar Contraseña"
+                        BackgroundColor="#0094FF"
+                        TextColor="White"
+                        CornerRadius="14"
+                        HeightRequest="55"
+                        Clicked="CambiarClave_Clicked"/>
+
+                <!-- BOTÓN INFORMACIÓN -->
+                <Button Text="Información de la App"
+                        BackgroundColor="#19C7CE"
+                        TextColor="White"
+                        CornerRadius="14"
+                        HeightRequest="55"
+                        Clicked="InfoApp_Clicked"/>
+
+                <!-- BOTÓN CERRAR SESIÓN -->
+                <Button Text="Cerrar Sesión"
+                        BackgroundColor="#FF4B4B"
+                        TextColor="White"
+                        CornerRadius="14"
+                        HeightRequest="55"
+                        Clicked="CerrarSesion_Clicked"/>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>

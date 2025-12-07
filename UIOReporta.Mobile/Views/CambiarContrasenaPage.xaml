@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage 
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="UIOReporta.Mobile.Views.CambiarContrasenaPage"
+    BackgroundColor="{StaticResource FondoGris}"
+    Title="Cambiar Contraseña">
+
+    <Grid>
+
+        <Image Source="pattern_quito.png"
+               Aspect="AspectFill"
+               Opacity="0.9"
+               IsEnabled="False"/>
+
+        <ScrollView>
+            <VerticalStackLayout Padding="25" Spacing="25">
+
+                <Frame BackgroundColor="White"
+                       CornerRadius="20"
+                       Padding="25"
+                       HasShadow="True"
+                       BorderColor="#D9D9D9">
+
+                    <VerticalStackLayout Spacing="20">
+
+                        <Label Text="Actualiza tu contraseña"
+                               FontSize="20"
+                               FontAttributes="Bold"
+                               TextColor="#002A86"/>
+
+                        <Entry Placeholder="Contraseña actual"
+                               x:Name="txtActual"
+                               IsPassword="True"
+                               BackgroundColor="#f2f2f2"/>
+
+                        <Entry Placeholder="Nueva contraseña"
+                               x:Name="txtNueva"
+                               IsPassword="True"
+                               BackgroundColor="#f2f2f2"/>
+
+                        <Entry Placeholder="Confirmar nueva contraseña"
+                               x:Name="txtConfirmar"
+                               IsPassword="True"
+                               BackgroundColor="#f2f2f2"/>
+
+                    </VerticalStackLayout>
+
+                </Frame>
+
+                <Button Text="Actualizar Contraseña"
+                        Style="{StaticResource BotonPrimario}"
+                        HeightRequest="55"
+                        Clicked="Guardar_Clicked"/>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="UIOReporta.Mobile.Views.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Iniciar Sesión"
+    BackgroundColor="#e0ecf4">
+
+    <Grid Padding="25">
+        <Image Source="pattern_quito.png"
+               Aspect="AspectFill"
+               Opacity="1" />
+        
+        <VerticalStackLayout Spacing="18">
+
+            <Image Source="logo_uioreporta.png"
+                   HeightRequest="120"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Bienvenido"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#003B6F" />
+
+            <!-- Campo Email -->
+            <Entry x:Name="EmailEntry"
+                   Placeholder="Correo electrónico"
+                   Keyboard="Email"
+                   BackgroundColor="White"
+                   TextColor="Black"
+                   PlaceholderColor="#777" />
+
+            <!-- Campo Contraseña + Ojo -->
+            <Grid ColumnDefinitions="*,Auto">
+
+                <Entry x:Name="PasswordEntry"
+                       Grid.Column="0"
+                       Placeholder="Contraseña"
+                       IsPassword="True"
+                       TextColor="Black"
+                       BackgroundColor="White"                       
+                       PlaceholderColor="#777" />
+
+                <ImageButton x:Name="PasswordToggleBtn"
+                             Grid.Column="1"
+                             Source="eye_show.png"
+                             WidthRequest="10"
+                             HeightRequest="10"
+                             BackgroundColor="#F2F0F0"
+                             Clicked="TogglePasswordVisibility" />
+
+            </Grid>
+
+            <!-- Botón Iniciar Sesión -->
+            <Button Text="Iniciar sesión"
+                    BackgroundColor="#003B6F"
+                    TextColor="White"
+                    HeightRequest="45"
+                    CornerRadius="20"
+                    Clicked="OnLoginClicked" />
+
+            <!-- Ir a registro -->
+            <Label Text="¿No tienes cuenta? Regístrate aquí"
+                   TextColor="#003B6F"
+                   HorizontalOptions="Center">
+
+                <Label.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="GoToRegister" />
+                </Label.GestureRecognizers>
+
+            </Label>
+
+        </VerticalStackLayout>
+    </Grid>
+
+</ContentPage>
